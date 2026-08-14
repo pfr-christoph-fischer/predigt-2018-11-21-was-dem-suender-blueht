@@ -10,7 +10,7 @@ summary: "Wir können es drehen und wenden wie wir es wollen: Keiner von uns leb
 source: pfarrplaner
 source_id: "137@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Was dem Sünder blüht\"."
-audio: audio.mp3
+audio: was-dem-suender-blueht.mp3
 audio_duration: "20:49"
 legacy_id: 137
 events:
